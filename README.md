@@ -1,8 +1,4 @@
-Here is a complete `README.md` file for your project. You can copy and paste this directly into a new file named `README.md` in your project's root directory.
 
------
-
-````markdown
 # 🤖 AI-Powered Career Recommendation System
 
 This project is an AI-powered career recommendation system built with Python and Streamlit. It suggests suitable career paths to a user based on their skills, interests, and qualifications.
@@ -27,7 +23,7 @@ Follow these instructions to set up and run the project on a new computer.
 
 First, clone the project from GitHub and navigate into the directory:
 
-```bash
+```
 git clone [https://github.com/A-ditya-Keshri/Career-Recommendation-system.git](https://github.com/A-ditya-Keshri/Career-Recommendation-system.git)
 cd Career-Recommendation-system
 ````
@@ -94,3 +90,4 @@ Your web browser will automatically open, and you can now interact with the Care
 
 ```
 ```
+
