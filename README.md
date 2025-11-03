@@ -88,6 +88,5 @@ python -m streamlit run streamlit_app.py
 
 Your web browser will automatically open, and you can now interact with the Career Recommendation System.
 
-```
-```
+
 
